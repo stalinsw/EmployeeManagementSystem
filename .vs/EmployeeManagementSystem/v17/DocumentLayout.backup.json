@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\EmployeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5377D59D-0A67-4E01-B27E-D50421D1214A}|EMS.API\\EMS.API.csproj|c:\\users\\user\\employeemanagementsystem\\ems.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5377D59D-0A67-4E01-B27E-D50421D1214A}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5377D59D-0A67-4E01-B27E-D50421D1214A}|EMS.API\\EMS.API.csproj|c:\\users\\user\\employeemanagementsystem\\ems.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5377D59D-0A67-4E01-B27E-D50421D1214A}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87085406-5D16-4446-BAB1-879946132470}|EMS.Domain\\EMS.Domain.csproj|c:\\users\\user\\employeemanagementsystem\\ems.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87085406-5D16-4446-BAB1-879946132470}|EMS.Domain\\EMS.Domain.csproj|solutionrelative:ems.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|c:\\users\\user\\employeemanagementsystem\\ems.application\\dtos\\auth\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|solutionrelative:ems.application\\dtos\\auth\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5377D59D-0A67-4E01-B27E-D50421D1214A}|EMS.API\\EMS.API.csproj|c:\\users\\user\\employeemanagementsystem\\ems.api\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5377D59D-0A67-4E01-B27E-D50421D1214A}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|c:\\users\\user\\employeemanagementsystem\\ems.application\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|solutionrelative:ems.application\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|c:\\users\\user\\employeemanagementsystem\\ems.application\\dtos\\employee\\employeeresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|solutionrelative:ems.application\\dtos\\employee\\employeeresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|c:\\users\\user\\employeemanagementsystem\\ems.application\\dtos\\employee\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|solutionrelative:ems.application\\dtos\\employee\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|c:\\users\\user\\employeemanagementsystem\\ems.application\\dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|solutionrelative:ems.application\\dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|c:\\users\\user\\employeemanagementsystem\\ems.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DE29A1-0B97-4C1D-9052-5EB23F310F2A}|EMS.Application\\EMS.Application.csproj|solutionrelative:ems.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "EMS.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "EMS.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:17:30.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "EMS.Application\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "ToolTip": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "RelativeToolTip": "EMS.Application\\DTOs\\Auth\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:04:17.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.API\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EMS.API\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.API\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EMS.API\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAzwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:13:22.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LeaveController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.API\\Controllers\\LeaveController.cs",
+              "RelativeDocumentMoniker": "EMS.API\\Controllers\\LeaveController.cs",
+              "ToolTip": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.API\\Controllers\\LeaveController.cs",
+              "RelativeToolTip": "EMS.API\\Controllers\\LeaveController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwCMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:23:03.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EMS.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EMS.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAD8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:28:18.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\DTOs\\Employee\\EmployeeResponseDto.cs",
+              "RelativeDocumentMoniker": "EMS.Application\\DTOs\\Employee\\EmployeeResponseDto.cs",
+              "ToolTip": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\DTOs\\Employee\\EmployeeResponseDto.cs",
+              "RelativeToolTip": "EMS.Application\\DTOs\\Employee\\EmployeeResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:07:59.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateEmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\DTOs\\Employee\\CreateEmployeeDto.cs",
+              "RelativeDocumentMoniker": "EMS.Application\\DTOs\\Employee\\CreateEmployeeDto.cs",
+              "ToolTip": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\DTOs\\Employee\\CreateEmployeeDto.cs",
+              "RelativeToolTip": "EMS.Application\\DTOs\\Employee\\CreateEmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:07:57.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\Common\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "EMS.Application\\Common\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\Common\\ApiResponse.cs",
+              "RelativeToolTip": "EMS.Application\\Common\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:24:14.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "EMS.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeToolTip": "EMS.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:07:51.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "EMS.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\USER\\EmployeeManagementSystem\\EMS.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "EMS.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T17:07:48.655Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
