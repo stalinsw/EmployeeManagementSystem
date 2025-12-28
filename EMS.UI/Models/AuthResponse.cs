@@ -1,8 +1,8 @@
 ﻿using EMS.Domain.Enums;
 
-namespace EMS.Application.DTOs.Auth
+namespace EMS.UI.Models
 {
-    public class AuthResponseDto
+    public class AuthResponse
     {
         public string Token { get; set; }
         public UserRole Role { get; set; }

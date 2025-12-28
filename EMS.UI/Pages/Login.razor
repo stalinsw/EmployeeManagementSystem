@@ -1,0 +1,52 @@
+﻿@page "/login"
+@using EMS.UI.Services
+
+@inject AuthService Auth
+@inject NavigationManager Nav
+
+<div class="d-flex justify-content-center align-items-center vh-100 bg-light">
+    <div class="card shadow-sm" style="width: 380px;">
+        <div class="card-body">
+
+            <h4 class="text-center mb-4">Employee Management System</h4>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="Enter email" @bind="email" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password" class="form-control" placeholder="Enter password" @bind="password" />
+            </div>
+
+            <button class="btn btn-primary w-100" @onclick="LoginUser">
+                Login
+            </button>
+
+        </div>
+    </div>
+</div>
+
+@code
+{
+    private string email;
+    private string password;
+    private string error;
+
+    private async Task LoginUser()
+    {
+        error = null;
+
+        var success = await Auth.Login(email, password);
+
+        if (success)
+        {
+            Nav.NavigateTo("/employees", replace: true);
+        }
+        else
+        {
+            error = "Invalid email or password";
+        }
+    }
+}

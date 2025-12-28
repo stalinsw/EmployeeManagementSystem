@@ -1,7 +1,7 @@
 ﻿using EMS.API.Helpers;
-using EMS.Application.Common;
 using EMS.Application.DTOs.Auth;
-using EMS.Application.DTOs.Employee;
+using EMS.Contracts.Auth;
+using EMS.Contracts.Common;
 using EMS.Domain.Entities;
 using EMS.Infrastructure;
 using Microsoft.AspNetCore.Authorization;
@@ -23,6 +23,7 @@ namespace EMS.API.Controllers
         }
 
         [HttpPost("register")]
+        [AllowAnonymous]
         public IActionResult Register(RegisterRequestDto dto)
         {
             if (_context.Users.Any(x => x.Email == dto.Email))
@@ -66,6 +67,7 @@ namespace EMS.API.Controllers
         }
 
         [HttpPost("login")]
+        [AllowAnonymous]
         public IActionResult Login(LoginRequestDto dto)
         {
             var hashedPassword = PasswordHelper.HashPassword(dto.Password);

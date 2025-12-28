@@ -1,5 +1,4 @@
-﻿
-namespace EMS.Application.Common;
+﻿namespace EMS.Contracts.Common;
 
 public class ApiResponse<T>
 {

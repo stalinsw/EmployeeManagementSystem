@@ -1,5 +1,4 @@
-﻿
-namespace EMS.Application.DTOs.Auth;
+﻿namespace EMS.Contracts.Auth;
 
 public class LoginRequestDto
 {

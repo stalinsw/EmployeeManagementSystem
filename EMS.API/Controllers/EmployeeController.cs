@@ -1,9 +1,8 @@
-﻿using EMS.Application.Common;
-using EMS.Application.DTOs.Employee;
+﻿using EMS.Application.DTOs.Employee;
+using EMS.Contracts.Common;
 using EMS.Domain.Entities;
 using EMS.Infrastructure;
 using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using System.Security.Claims;
 
