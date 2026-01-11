@@ -1,44 +1,98 @@
 ﻿@page "/login"
 @using EMS.UI.Services
+@using System.ComponentModel.DataAnnotations
+@using EMS.UI.Shared
+@layout AuthLayout
 
 @inject AuthService Auth
 @inject NavigationManager Nav
 
-<div class="d-flex justify-content-center align-items-center vh-100 bg-light">
-    <div class="card shadow-sm" style="width: 380px;">
-        <div class="card-body">
+<div class="container-fluid bg-light min-vh-100 d-flex align-items-center justify-content-center p-4">
+    <div class="card shadow-lg border-0" style="max-width: 420px; width: 100%;">
 
-            <h4 class="text-center mb-4">Employee Management System</h4>
-
-            <div class="mb-3">
-                <label class="form-label">Email</label>
-                <input type="email" class="form-control" placeholder="Enter email" @bind="email" />
+        <div class="card-header text-center text-white py-4" style="background-color:#1A2B3C;">
+            <div class="d-inline-flex align-items-center justify-content-center bg-primary rounded mb-3"
+                 style="width:48px;height:48px;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none"
+                     viewBox="0 0 24 24" stroke="currentColor" class="text-white">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                </svg>
             </div>
 
-            <div class="mb-3">
-                <label class="form-label">Password</label>
-                <input type="password" class="form-control" placeholder="Enter password" @bind="password" />
-            </div>
+            <h4 class="fw-bold mb-1">
+                @(isLogin ? "Welcome Back" : "Join the Team")
+            </h4>
+            <p class="text-white-50 small mb-0">
+                @(isLogin ? "Please enter your details to sign in."
+                                : "Create your account to get started.")
+            </p>
+        </div>
 
-            <button class="btn btn-primary w-100" @onclick="LoginUser">
-                Login
+        <div class="card-body p-4">
+            <EditForm Model="@authModel" OnValidSubmit="HandleSubmit">
+                <DataAnnotationsValidator />
+                @if (!isLogin)
+                {
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Full Name</label>
+                        <InputText class="form-control form-control-lg" placeholder="John Doe" @bind-Value="authModel.FullName" />
+                        <ValidationMessage For="@(() => authModel.Email)" />
+                    </div>
+                }
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Email Address</label>
+                    <InputText class="form-control form-control-lg" type="email" placeholder="name@company.com" @bind-Value="authModel.Email" />
+                    <ValidationMessage For="@(() => authModel.Email)" />
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label fw-semibold">Password</label>
+                    <InputText class="form-control form-control-lg" type="password" placeholder="••••••••" @bind-Value="authModel.Password" />
+                    <ValidationMessage For="@(() => authModel.Password)" />
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg w-100">
+                    @(isLogin ? "Sign In" : "Register Now")
+                </button>
+            </EditForm>
+        </div>
+
+        <div class="card-footer bg-white text-center border-0 pb-4">
+            <span class="text-muted">
+                @(isLogin ? "Don't have an account?" : "Already have an account?")
+            </span>
+            <button class="btn btn-link fw-bold ps-1" @onclick="ToggleForm">
+                @(isLogin ? "Create Account" : "Login here")
             </button>
-
         </div>
     </div>
 </div>
 
+
 @code
 {
-    private string email;
-    private string password;
-    private string error;
+    private bool isLogin = true;
+    private AuthModel authModel = new AuthModel();
+    private void ToggleForm() => isLogin = !isLogin;
+    private bool sucessLogin = true;
+
+    private async Task HandleSubmit()
+    {
+        if (isLogin)
+        {
+            await LoginUser();
+        }
+        else
+        {
+            await RegisterUser();
+        }
+    }
 
     private async Task LoginUser()
     {
-        error = null;
-
-        var success = await Auth.Login(email, password);
+        var success = await Auth.Login(authModel.Email, authModel.Password);
 
         if (success)
         {
@@ -46,7 +100,24 @@
         }
         else
         {
-            error = "Invalid email or password";
+            // loginError = "Invalid email or password";
         }
+    }
+
+    private async Task RegisterUser()
+    {
+        
+    }
+
+
+    public class AuthModel
+    {
+        public string FullName { get; set; } = string.Empty;
+
+        [Required, EmailAddress]
+        public string Email { get; set; } = string.Empty;
+
+        [Required, MinLength(6)]
+        public string Password { get; set; } = string.Empty;
     }
 }
